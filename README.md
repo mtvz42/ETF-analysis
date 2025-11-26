@@ -1,2 +1,34 @@
-# ETF-rolling-window-analysis
-This project performs a financial analysis of several ETFs (Exchange Traded Funds) using a Rolling Window approach
+# ETF Rolling Window Analysis
+
+## Overview
+This project performs a financial analysis of several ETFs (Exchange Traded Funds) using a **Rolling Window** approach. Unlike static "Buy & Hold" analysis which depends heavily on specific start and end dates, rolling window analysis evaluates performance over many overlapping periods (e.g., every possible 3-month period in the history). This provides a more robust measure of consistency and risk.
+
+## ETFs Analyzed
+The analysis includes the following ETFs:
+- **VWCE**: Vanguard FTSE All-World UCITS ETF
+- **EIMI**: iShares Core MSCI EM IMI UCITS ETF
+- **MEUD**: Lyxor STOXX Europe 600 (DR) UCITS ETF
+- **SWDA**: iShares Core MSCI World UCITS ETF
+
+## Methodology
+The notebook aligns all datasets to a common starting date to ensure a fair comparison. It then calculates returns for a user-defined rolling window (default: 63 trading days, approx. 3 months).
+
+### Key Metrics (KPIs)
+- **Average Rolling Return**: Expected return over the window.
+- **Volatility (Standard Deviation)**: Risk measure.
+- **Sharpe Ratio**: Risk-adjusted return (Total Risk).
+- **Sortino Ratio**: Risk-adjusted return (Downside Risk only).
+- **Win Rate**: Percentage of positive periods.
+- **CAGR**: Compound Annual Growth Rate (for Buy & Hold comparison).
+
+## How to Use
+1.  Ensure you have Python and Jupyter Notebook installed.
+2.  Install dependencies:
+    ```bash
+    pip install pandas
+    ```
+3.  Place the CSV files (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`) in the same directory.
+4.  Open `ETFs_analysis.ipynb` and run all cells.
+
+## Data Sources
+Historical data was sourced from Investing.com.
