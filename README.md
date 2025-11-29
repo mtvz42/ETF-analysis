@@ -5,10 +5,10 @@ This project performs a financial analysis of several ETFs (Exchange Traded Fund
 
 ## ETFs Analyzed
 The analysis includes the following ETFs:
-- **VWCE**: Vanguard FTSE All-World UCITS ETF
-- **EIMI**: iShares Core MSCI EM IMI UCITS ETF
-- **MEUD**: Lyxor STOXX Europe 600 (DR) UCITS ETF
-- **SWDA**: iShares Core MSCI World UCITS ETF
+- **VWCE**: Vanguard FTSE All-World UCITS ETF (USD) Accumulating
+- **EIMI**: iShares Core MSCI Emerging Markets IMI UCITS ETF (Acc)
+- **MEUD**: Amundi Core Stoxx Europe 600 UCITS ETF Acc
+- **SWDA**: iShares Core MSCI World UCITS ETF USD (Acc)
 
 ## Methodology
 The notebook aligns all datasets to a common starting date to ensure a fair comparison. It then calculates returns for a user-defined rolling window (default: 63 trading days, approx. 3 months).
