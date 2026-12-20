@@ -50,7 +50,7 @@ These figures describe the past and depend on the period analysed: they are not 
 
 ## How to Use
 
-**In the browser, nothing to install:** click *Open in Colab* above, then *Runtime → Run all*. The first code cell downloads the data and installs yfinance automatically. To try other ETFs, change `DATA_SOURCE` and `TICKERS` as described below.
+**In the browser, nothing to install:** click *Open in Colab* above, then *Runtime → Run all*. A setup cell at the top of the notebook downloads the data and installs yfinance automatically. To try other ETFs, change `DATA_SOURCE` and `TICKERS` as described below.
 
 **On your computer:**
 
@@ -59,7 +59,7 @@ These figures describe the past and depend on the period analysed: they are not 
     ```bash
     pip install -r requirements.txt
     ```
-3.  Choose the data source in the second code cell of the notebook:
+3.  Choose the data source in the *Settings* at the top of the third code cell of the notebook:
     - `DATA_SOURCE = "csv"` (default): uses the price data included in the `data/` folder (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`), exported from Investing.com. This reproduces the results above.
     - `DATA_SOURCE = "yahoo"`: downloads the latest prices from Yahoo Finance with [yfinance](https://github.com/ranaroussi/yfinance), so you can analyse up-to-date data or other ETFs. Edit the `TICKERS` dictionary with the Yahoo Finance tickers you want, e.g. `'CSPX': 'CSSPX.MI'`.
 4.  Open `ETFs_analysis.ipynb` and run all cells.
