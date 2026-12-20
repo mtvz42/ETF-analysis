@@ -34,7 +34,15 @@ With the data included in the repository (14/01/2020 to 25/11/2025) and the defa
 
 The two global ETFs (SWDA and VWCE) had the best risk-adjusted returns and the highest share of positive 3-month periods; emerging markets (EIMI) had the lowest return with the highest volatility.
 
-![Rolling 63-day returns of VWCE, EIMI, MEUD and SWDA](images/rolling_returns.png)
+Over time, the four ETFs move almost together: the 63-day rolling returns (smoothed with a 21-day moving average) are strongly correlated, and SWDA and VWCE almost overlap. Seen this way, the differences between them are small.
+
+![Rolling 63-day returns of VWCE, EIMI, MEUD and SWDA over time](images/rolling_returns.png)
+
+The differences become clear when looking at the distribution of the returns of all the 63-day periods: the global ETFs have higher and more consistent returns, while EIMI has a wider spread and more negative periods.
+
+![Distribution of the rolling 63-day returns of SWDA, VWCE, MEUD and EIMI](images/rolling_returns_distribution.png)
+
+*Box: middle 50% of the periods · line: median · diamond: mean · whiskers: 5th–95th percentile.*
 
 These figures describe the past and depend on the period analysed: they are not a forecast and not investment advice.
 
