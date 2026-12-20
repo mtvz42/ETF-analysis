@@ -52,11 +52,19 @@ These figures describe the past and depend on the period analysed: they are not 
     ```bash
     pip install -r requirements.txt
     ```
-3.  The price data is already included in the `data/` folder (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`). To use more recent data, download the historical prices from Investing.com and replace these files, keeping the same names. The notebook reads them from `data/`, relative to the notebook itself.
+3.  Choose the data source in the second code cell of the notebook:
+    - `DATA_SOURCE = "csv"` (default): uses the price data included in the `data/` folder (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`), exported from Investing.com. This reproduces the results above.
+    - `DATA_SOURCE = "yahoo"`: downloads the latest prices from Yahoo Finance with [yfinance](https://github.com/ranaroussi/yfinance), so you can analyse up-to-date data or other ETFs. Edit the `TICKERS` dictionary with the Yahoo Finance tickers you want, e.g. `'CSPX': 'CSSPX.MI'`.
 4.  Open `ETFs_analysis.ipynb` and run all cells.
 
+### Notes on Yahoo Finance data
+
+- The analysis starts from the latest first date among the selected ETFs. On Yahoo Finance, **MEUD** (`MEUD.MI`) has prices only from February 2024, so with the default tickers the analysis covers a much shorter period than with the CSV files: remove MEUD from `TICKERS` for a longer history.
+- yfinance is not an official Yahoo API: if Yahoo changes its website, downloads can stop working until the library is updated (`pip install -U yfinance`).
+- Use accumulating ETFs (or check the dividends): the analysis uses closing prices, which do not include distributed dividends.
+
 ## Data Sources
-Historical data was sourced from Investing.com.
+The data in `data/` was sourced from Investing.com (Borsa Italiana prices). With `DATA_SOURCE = "yahoo"`, prices are downloaded from Yahoo Finance.
 
 ## License
 
