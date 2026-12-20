@@ -27,7 +27,7 @@ The notebook aligns all datasets to a common starting date to ensure a fair comp
     ```bash
     pip install pandas
     ```
-3.  Place the CSV files (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`) in the same directory.
+3.  The price data is already included in the `data/` folder (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`). To use more recent data, download the historical prices from Investing.com and replace these files, keeping the same names. The notebook reads them from `data/`, relative to the notebook itself.
 4.  Open `ETFs_analysis.ipynb` and run all cells.
 
 ## Data Sources
