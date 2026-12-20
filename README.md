@@ -32,3 +32,7 @@ The notebook aligns all datasets to a common starting date to ensure a fair comp
 
 ## Data Sources
 Historical data was sourced from Investing.com.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The price data in `data/` comes from Investing.com and is not covered by this license: it is subject to Investing.com's terms of use.
