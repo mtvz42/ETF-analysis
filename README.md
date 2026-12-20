@@ -1,4 +1,4 @@
-# ETF Rolling Window Analysis
+# ETF Analysis
 
 ## Overview
 This project performs a financial analysis of several ETFs (Exchange Traded Funds) using a **Rolling Window** approach. Unlike static "Buy & Hold" analysis which depends heavily on specific start and end dates, rolling window analysis evaluates performance over many overlapping periods (e.g., every possible 3-month period in the history). This provides a more robust measure of consistency and risk.
