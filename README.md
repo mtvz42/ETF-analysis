@@ -1,5 +1,7 @@
 # ETF Analysis
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtvz42/ETF-analysis/blob/main/ETFs_analysis.ipynb)
+
 ## Overview
 This project performs a financial analysis of several ETFs (Exchange Traded Funds) using a **Rolling Window** approach. Unlike static "Buy & Hold" analysis which depends heavily on specific start and end dates, rolling window analysis evaluates performance over many overlapping periods (e.g., every possible 3-month period in the history). This provides a more robust measure of consistency and risk.
 
@@ -47,6 +49,11 @@ The differences become clear when looking at the distribution of the returns of 
 These figures describe the past and depend on the period analysed: they are not a forecast and not investment advice.
 
 ## How to Use
+
+**In the browser, nothing to install:** click *Open in Colab* above, then *Runtime → Run all*. The first code cell downloads the data and installs yfinance automatically. To try other ETFs, change `DATA_SOURCE` and `TICKERS` as described below.
+
+**On your computer:**
+
 1.  Ensure you have Python and Jupyter Notebook installed.
 2.  Install the dependencies:
     ```bash
