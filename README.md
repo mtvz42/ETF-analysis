@@ -3,10 +3,16 @@
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mtvz42/ETF-analysis/blob/main/ETFs_analysis.ipynb)
 
 ## Overview
-This project performs a financial analysis of several ETFs (Exchange Traded Funds) using a **Rolling Window** approach. Unlike static "Buy & Hold" analysis which depends heavily on specific start and end dates, rolling window analysis evaluates performance over many overlapping periods (e.g., every possible 3-month period in the history). This provides a more robust measure of consistency and risk.
+Compare **any ETFs** with a **Rolling Window** analysis. Unlike static "Buy & Hold" analysis, which depends heavily on specific start and end dates, rolling window analysis evaluates performance over many overlapping periods (e.g., every possible 3-month period in the history). This provides a more robust measure of consistency and risk.
 
-## ETFs Analyzed
-The analysis includes the following ETFs:
+You choose the ETFs and where the prices come from:
+- **Yahoo Finance**: list the tickers you want and the notebook downloads the latest prices with yfinance;
+- **CSV files**: historical prices exported from Investing.com, placed in the `data/` folder.
+
+See [How to Use](#how-to-use) to set them up, or try it in the browser with *Open in Colab*.
+
+## Example: the ETFs analysed here
+The results below use four ETFs as an example, with the CSV files included in `data/`:
 - **VWCE**: Vanguard FTSE All-World UCITS ETF (USD) Accumulating
 - **EIMI**: iShares Core MSCI Emerging Markets IMI UCITS ETF (Acc)
 - **MEUD**: Amundi Core Stoxx Europe 600 UCITS ETF Acc
@@ -60,7 +66,7 @@ These figures describe the past and depend on the period analysed: they are not 
     pip install -r requirements.txt
     ```
 3.  Choose the data source in the *Settings* at the top of the third code cell of the notebook:
-    - `DATA_SOURCE = "csv"` (default): uses the price data included in the `data/` folder (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`), exported from Investing.com. This reproduces the results above.
+    - `DATA_SOURCE = "csv"` (default): uses the price data in the `data/` folder, one `<name>.csv` file per ETF listed in `TICKERS`. The included files (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`) reproduce the results above. To use other ETFs, export their historical data from Investing.com in the same format (columns `Data` and `Ultimo`, date `dd.mm.yyyy`, decimal comma, as in the Italian version of the site).
     - `DATA_SOURCE = "yahoo"`: downloads the latest prices from Yahoo Finance with [yfinance](https://github.com/ranaroussi/yfinance), so you can analyse up-to-date data or other ETFs. Edit the `TICKERS` dictionary with the Yahoo Finance tickers you want, e.g. `'CSPX': 'CSSPX.MI'`.
 4.  Open `ETFs_analysis.ipynb` and run all cells.
 
