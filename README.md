@@ -21,11 +21,28 @@ The notebook aligns all datasets to a common starting date to ensure a fair comp
 - **Win Rate**: Percentage of positive periods.
 - **CAGR**: Compound Annual Growth Rate (for Buy & Hold comparison).
 
+## Results
+
+With the data included in the repository (14/01/2020 to 25/11/2025) and the default window of 63 trading days (about 3 months):
+
+| ETF | Average rolling return | Volatility | Sharpe | Sortino | Win rate | Total return | CAGR (buy & hold) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| VWCE | 3.27% | 6.37% | 0.51 | 0.72 | 74.81% | 81.26% | 10.67% |
+| EIMI | 2.18% | 7.20% | 0.30 | 0.51 | 61.48% | 35.07% | 5.26% |
+| MEUD | 2.79% | 6.57% | 0.42 | 0.55 | 71.04% | 58.99% | 8.23% |
+| SWDA | 3.48% | 6.54% | 0.53 | 0.74 | 75.51% | 90.54% | 11.62% |
+
+The two global ETFs (SWDA and VWCE) had the best risk-adjusted returns and the highest share of positive 3-month periods; emerging markets (EIMI) had the lowest return with the highest volatility.
+
+![Rolling 63-day returns of VWCE, EIMI, MEUD and SWDA](images/rolling_returns.png)
+
+These figures describe the past and depend on the period analysed: they are not a forecast and not investment advice.
+
 ## How to Use
 1.  Ensure you have Python and Jupyter Notebook installed.
-2.  Install dependencies:
+2.  Install the dependencies:
     ```bash
-    pip install pandas
+    pip install -r requirements.txt
     ```
 3.  The price data is already included in the `data/` folder (`VWCE.csv`, `EIMI.csv`, `MEUD.csv`, `SWDA.csv`). To use more recent data, download the historical prices from Investing.com and replace these files, keeping the same names. The notebook reads them from `data/`, relative to the notebook itself.
 4.  Open `ETFs_analysis.ipynb` and run all cells.
